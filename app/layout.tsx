@@ -3,8 +3,8 @@ import './globals.css'
 import { ThemeProvider } from './components/ThemeProvider'
 
 export const metadata: Metadata = {
-  title: 'Base Mini App',
-  description: 'Built with Zara',
+  title: 'TrackerBurn - Privacy-First Browser Extension',
+  description: 'Browse freely, earn tokens, and reclaim your online privacy with TrackerBurn on Base',
 }
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <ThemeProvider defaultTheme="default">
+        <ThemeProvider defaultTheme="base">
           {children}
         </ThemeProvider>
       </body>
